@@ -1,4 +1,48 @@
 @import "tailwindcss";
 
-html { scroll-behavior: smooth; }
-body { font-family: var(--font-hind), sans-serif; background: #f8fbfb; color: #0f2e2e; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  background: #f7fbfa;
+  color: #073d39;
+  font-family: var(--font-hind), sans-serif;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease,
+    box-shadow 160ms ease, transform 160ms ease;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #65b9ad;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #c9e8e2;
+  color: #073d39;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

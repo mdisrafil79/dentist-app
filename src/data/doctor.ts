@@ -1,9 +1,9 @@
 import { Service, ChamberInfo, Review, FaqItem } from "@/types";
 
 export const doctor = {
-  phone: "01712-345678",
+  phone: "017******78",
   email: "dr.tanvir@brightsmile.com",
-  clinic: { en: "Bright Smile Dental Care", bn: "ব্রাইট স্মাইল ডেন্টাল কেয়ার" },
+  clinic: { en: "Dr. Tanvir Ahmed", bn: "ডা. তানভীর আহমেদ" },
   bmdc: "BMDC Reg. No. 7845",
   workplace: {
     en: "Associate Professor, Dhaka Dental College & Hospital",
@@ -57,4 +57,5 @@ export const faqs: FaqItem[] = [
   { id: "2", question: { en: "Do I need to bring previous reports?", bn: "আগের রিপোর্ট নিয়ে আসতে হবে কি?" }, answer: { en: "Yes, please bring previous X-rays and prescriptions if available.", bn: "হ্যাঁ, থাকলে আগের এক্স-রে ও প্রেসক্রিপশন সঙ্গে নিয়ে আসুন।" } },
   { id: "3", question: { en: "Is root canal painful?", bn: "রুট ক্যানেল কি ব্যথার?" }, answer: { en: "No. We use modern anesthesia and rotary technology for painless treatment.", bn: "না। আমরা আধুনিক অ্যানেস্থেশিয়া ও রোটারি প্রযুক্তি ব্যবহার করি, তাই ব্যথা হয় না।" } },
   { id: "4", question: { en: "How does online consultation work?", bn: "অনলাইন পরামর্শ কীভাবে হয়?" }, answer: { en: "Book a serial, join the video call at your time, and get your prescription afterwards.", bn: "সিরিয়াল নিন, নির্ধারিত সময়ে ভিডিও কলে যোগ দিন, পরে প্রেসক্রিপশন পেয়ে যাবেন।" } },
+  { id: "5", question: { en: "How long does treatment take?", bn: "চিকিৎসায় কত সময় লাগে?" }, answer: { en: "It depends on the treatment. The doctor will explain the expected time after an examination.", bn: "চিকিৎসার ধরন অনুযায়ী সময় ভিন্ন হয়। পরীক্ষা শেষে ডাক্তার সম্ভাব্য সময় জানিয়ে দেবেন।" } },
 ];
